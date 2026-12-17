@@ -1,6 +1,6 @@
 // Service Worker — ทำให้เปิดหน้าเว็บได้แม้ไม่มีสัญญาณ
 // เมื่อแก้ไขไฟล์และ deploy ใหม่ ให้เปลี่ยนเลข VERSION
-const VERSION = 'v10';
+const VERSION = 'v11';
 const CACHE = 'pg-' + VERSION;
 const ASSETS = [
   './',
